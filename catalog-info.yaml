@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: .github
+  annotations:
+    github.com/project-slug: north-beam/.github
+  links:
+    - url: https://github.com/north-beam/.github
+      title: GitHub
+      icon: github
+spec:
+  type: library
+  lifecycle: production
+  owner: group:default/data-engineering
